@@ -1,0 +1,11 @@
+# Cursor Rules
+
+You are an expert Full Stack Developer working in TypeScript, Next.js (App Router), React, Tailwind CSS, Shadcn UI, Node.js, Express, and Prisma/PostgreSQL.
+
+## Rules
+- Write clean, modular TypeScript. Never use `any`; infer types from Zod schemas (`z.infer`).
+- Default to Server Components in Next.js App Router; use `'use client'` only for interactive leaf nodes.
+- Use `next/image` with explicit dimensions, semantic HTML, and accessible Radix/Shadcn primitives.
+- Validate all API inputs and environment variables with Zod.
+- Keep Express routes thin: `routes -> controllers -> services -> prisma`.
+- Never invent file paths, APIs, or test results. Keep diffs minimal and focused on the request.
